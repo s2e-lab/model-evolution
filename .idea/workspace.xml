@@ -6,10 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="b5547ba8-0dd8-47fb-bf2e-a89b23d694d3" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/../AnalyticaML/analyticaml.egg-info/PKG-INFO" beforeDir="false" afterPath="$PROJECT_DIR$/../AnalyticaML/analyticaml.egg-info/PKG-INFO" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/results/RQ1CommitsDistribution_both.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/results/RQ1CommitsDistribution_both.pdf" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/results/RQ1Heatmap_both.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/results/RQ1Heatmap_both.pdf" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/notebooks/rq1_analysis.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/notebooks/rq1_analysis.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/notebooks/rq3_analysis.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/notebooks/rq3_analysis.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -62,51 +59,51 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python tests.Python tests for test_filter_models.TestFilterModels.executor": "Run",
-    "Python tests.Python tests for test_filter_models.TestFilterModels.test_filter_models.executor": "Run",
-    "Python tests.Python tests for test_filter_models.TestSafetensorsReleaseDate.test_safetensors_release_date.executor": "Run",
-    "Python tests.Python tests for test_get_commit_logs.TestModelsCommits.executor": "Run",
-    "Python tests.Python tests for test_get_commit_logs.TestModelsCommits.test_get_commit_logs.executor": "Run",
-    "Python tests.Python tests for test_get_commit_logs.TestSelectModels.executor": "Run",
-    "Python.TO_DELETE_get_models.executor": "Run",
-    "Python.analyze_commit_history.executor": "Run",
-    "Python.analyze_commit_history_new.executor": "Run",
-    "Python.convert_commit_to_db_cache.executor": "Run",
-    "Python.convert_json_cache_to_db.executor": "Run",
-    "Python.convert_repo_evolution_to_db_cache.executor": "Run",
-    "Python.filter_models.executor": "Run",
-    "Python.fix_file_extension.executor": "Run",
-    "Python.get_commit_logs.executor": "Run",
-    "Python.get_models.executor": "Run",
-    "Python.merge_repo_evolution_caches.executor": "Run",
-    "Python.nb_utils.executor": "Run",
-    "Python.process_commit_history.executor": "Run",
-    "Python.sample_recent_models.executor": "Run",
-    "Python.select_models-v2.executor": "Run",
-    "Python.select_models-v3.executor": "Run",
-    "Python.select_models.executor": "Run",
-    "Python.utils.executor": "Run",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "database.data.extractors.current.export.id": "Tab-separated (TSV)_id",
-    "database.data.extractors.current.id": "Tab-separated (TSV)_id",
-    "git-widget-placeholder": "feat/minor-revision",
-    "last_opened_file_path": "/Users/joannacss/Documents/Portfolio/GitHub/s2e-lab/model-evolution/scripts/crc",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "settings.sync",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python tests.Python tests for test_filter_models.TestFilterModels.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for test_filter_models.TestFilterModels.test_filter_models.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for test_filter_models.TestSafetensorsReleaseDate.test_safetensors_release_date.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for test_get_commit_logs.TestModelsCommits.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for test_get_commit_logs.TestModelsCommits.test_get_commit_logs.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests for test_get_commit_logs.TestSelectModels.executor&quot;: &quot;Run&quot;,
+    &quot;Python.TO_DELETE_get_models.executor&quot;: &quot;Run&quot;,
+    &quot;Python.analyze_commit_history.executor&quot;: &quot;Run&quot;,
+    &quot;Python.analyze_commit_history_new.executor&quot;: &quot;Run&quot;,
+    &quot;Python.convert_commit_to_db_cache.executor&quot;: &quot;Run&quot;,
+    &quot;Python.convert_json_cache_to_db.executor&quot;: &quot;Run&quot;,
+    &quot;Python.convert_repo_evolution_to_db_cache.executor&quot;: &quot;Run&quot;,
+    &quot;Python.filter_models.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fix_file_extension.executor&quot;: &quot;Run&quot;,
+    &quot;Python.get_commit_logs.executor&quot;: &quot;Run&quot;,
+    &quot;Python.get_models.executor&quot;: &quot;Run&quot;,
+    &quot;Python.merge_repo_evolution_caches.executor&quot;: &quot;Run&quot;,
+    &quot;Python.nb_utils.executor&quot;: &quot;Run&quot;,
+    &quot;Python.process_commit_history.executor&quot;: &quot;Run&quot;,
+    &quot;Python.sample_recent_models.executor&quot;: &quot;Run&quot;,
+    &quot;Python.select_models-v2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.select_models-v3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.select_models.executor&quot;: &quot;Run&quot;,
+    &quot;Python.utils.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;database.data.extractors.current.export.id&quot;: &quot;Tab-separated (TSV)_id&quot;,
+    &quot;database.data.extractors.current.id&quot;: &quot;Tab-separated (TSV)_id&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feat/minor-revision&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/joannacss/Documents/Portfolio/GitHub/s2e-lab/model-evolution/scripts/crc&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.sync&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/scripts/crc" />
@@ -272,11 +269,11 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.analyze_commit_history" />
-        <item itemvalue="Python.get_commit_logs" />
         <item itemvalue="Python.sample_recent_models" />
-        <item itemvalue="Python.filter_models" />
         <item itemvalue="Python.nb_utils" />
+        <item itemvalue="Python.get_commit_logs" />
+        <item itemvalue="Python.filter_models" />
+        <item itemvalue="Python.analyze_commit_history" />
       </list>
     </recent_temporary>
   </component>
@@ -317,7 +314,8 @@
       <workItem from="1786561031466" duration="809000" />
       <workItem from="1786641676966" duration="44000" />
       <workItem from="1787604889699" duration="1811000" />
-      <workItem from="1791919298637" duration="26699000" />
+      <workItem from="1791919298637" duration="33898000" />
+      <workItem from="1797608687573" duration="618000" />
     </task>
     <task id="LOCAL-00001" summary="added a print statement to better indicate the filtering steps' statuses">
       <option name="closed" value="true" />
