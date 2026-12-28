@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this repository or the associated results, please cite the article below."
+title: "An Empirical Study of Safetensors' Usage Trends and Developers' Perceptions"
+type: software
+repository-code: "https://github.com/s2e-lab/model-evolution"
+authors:
+  - family-names: "Casey"
+    given-names: "Beatrice"
+  - family-names: "Damian"
+    given-names: "Kaia"
+  - family-names: "Cotaj"
+    given-names: "Andrew"
+  - family-names: "Santos"
+    given-names: "Joanna C. S."
+preferred-citation:
+  type: article
+  title: "An empirical study of safetensors’ usage trends and developers’ perceptions"
+  authors:
+    - family-names: "Casey"
+      given-names: "Beatrice"
+    - family-names: "Damian"
+      given-names: "Kaia"
+    - family-names: "Cotaj"
+      given-names: "Andrew"
+    - family-names: "Santos"
+      given-names: "Joanna C.S."
+  journal: "Journal of Systems and Software"
+  volume: 245
+  start: 113163
+  year: 2027
+  issn: "0164-1212"
+  doi: "10.1016/j.jss.2026.113163"
+  url: "https://www.sciencedirect.com/science/article/pii/S0164121226003961"
